@@ -1,0 +1,49 @@
+{
+  "name": "shopify-catalog-audit",
+  "version": "1.0.0",
+  "description": "Zero-dependency CLI & library to audit Shopify product catalogs (live storefronts or CSV exports) for missing titles, thin descriptions, missing/repeated/generic alt text, duplicate handles, and pricing gaps.",
+  "type": "module",
+  "bin": {
+    "shopify-catalog-audit": "./bin/cli.mjs"
+  },
+  "main": "./src/index.mjs",
+  "types": "./src/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./src/index.d.ts",
+      "import": "./src/index.mjs"
+    }
+  },
+  "files": [
+    "bin/",
+    "src/",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test test/scanner.test.mjs"
+  },
+  "keywords": [
+    "shopify",
+    "shopify-seo",
+    "catalog-audit",
+    "alt-text",
+    "ecommerce-seo",
+    "product-seo",
+    "cli",
+    "accessibility"
+  ],
+  "homepage": "https://catalogbeacon.com/tools/shopify-catalog-audit",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/782996012/shopify-catalog-audit.git"
+  },
+  "bugs": {
+    "url": "https://github.com/782996012/shopify-catalog-audit/issues"
+  },
+  "author": "CatalogBeacon <support@catalogbeacon.com>",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
